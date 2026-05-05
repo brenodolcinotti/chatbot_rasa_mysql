@@ -1,0 +1,28 @@
+[
+  {
+    "tag_name": "entity",
+    "ids_to_tags": {
+      "1": "B-cpf",
+      "2": "I-cpf",
+      "3": "L-cpf",
+      "4": "U-cpf",
+      "5": "B-medicamento",
+      "6": "I-medicamento",
+      "7": "L-medicamento",
+      "8": "U-medicamento",
+      "0": "O"
+    },
+    "tags_to_ids": {
+      "B-cpf": 1,
+      "I-cpf": 2,
+      "L-cpf": 3,
+      "U-cpf": 4,
+      "B-medicamento": 5,
+      "I-medicamento": 6,
+      "L-medicamento": 7,
+      "U-medicamento": 8,
+      "O": 0
+    },
+    "num_tags": 9
+  }
+]

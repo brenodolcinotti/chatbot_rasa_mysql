@@ -1,0 +1,45 @@
+version: "3.1"
+
+intents:
+  - cumprimentar
+  - despedir
+  - consultar_medicamento
+  - listar_fabricantes
+  - verificar_validade
+  - consultar_compras
+
+entities:
+  - medicamento
+  - cpf
+
+slots:
+  medicamento:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: medicamento
+  cpf:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: cpf
+
+responses:
+  utter_cumprimentar:
+    - text: "Olá! Sou o assistente da Farmácia. Como posso te ajudar hoje?"
+  utter_despedir:
+    - text: "Até logo! Se precisar de algo, é só chamar."
+  utter_iamabot:
+    - text: "Eu sou um robô, conectado ao banco de dados de medicamentos."
+
+actions:
+  - action_consultar_medicamento
+  - action_listar_fabricantes
+  - action_verificar_validade
+  - action_consultar_compras
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

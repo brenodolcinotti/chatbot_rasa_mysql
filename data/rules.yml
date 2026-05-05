@@ -1,0 +1,32 @@
+version: "3.1"
+
+rules:
+- rule: Responder ao cumprimento
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+
+- rule: Consultar medicamento
+  steps:
+  - intent: consultar_medicamento
+  - action: action_consultar_medicamento
+
+- rule: Listar fabricantes
+  steps:
+  - intent: listar_fabricantes
+  - action: action_listar_fabricantes
+
+- rule: Verificar validade
+  steps:
+  - intent: verificar_validade
+  - action: action_verificar_validade
+
+- rule: Consultar compras
+  steps:
+  - intent: consultar_compras
+  - action: action_consultar_compras
+
+- rule: Despedida
+  steps:
+  - intent: despedir
+  - action: utter_despedir

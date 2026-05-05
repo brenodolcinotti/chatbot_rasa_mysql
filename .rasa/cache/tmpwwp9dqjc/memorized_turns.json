@@ -1,0 +1,11 @@
+{
+  "lookup": {
+    "eJyLrq6NBQAEOAGx": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhLLUoMy0zObEoviwxJzMlMSW1tjYWAHM7IMI=": "action_verificar_validade",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEqhLLUoMy0zObEoviwxJzMlMSW1ljgDsWgkyvBYANrHRJg=": "action_listen",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKqtjQUAtm8ehQ==": "utter_cumprimentar",
+    "eJyLrq7VUaguKEoti09MLsnMz7NSqIYw4vMSc1OtFKCcnMziktQ8oNrS4tQioJrMPCC3xEohuTS3oCgzF8hOLKolYFRpSUlqUTyKDgLmxQIAFyo9lw==": "action_listen",
+    "eJyljkEOgCAMBL/CA3wBXzGGEOyhCS2kFC+Ev1ujF08evO0ku5Ndx1zcqAJHiEmxsHfjDoEjgXcPZGwKbN3eQKyDbKjepU5VkCxHmR+qrgoSXotfvq9rhVvP5gkEO6Z4Scuc2wmVaV4U": "action_consultar_medicamento",
+    "eJyljlEKgCAQRK/iATqBV4kQsf1Y0FXWtR/x7m3UTxAU9DcDM29m7mMyvTBszgfBTNb0UzjyCay5TMQqQJptFVgzSGrFmtBSYUyqPY8XVBMBdrfGL97btUy1ReW4BCsGf0DzR+Zz9+vEsgNoAoTC": "action_listen"
+  }
+}

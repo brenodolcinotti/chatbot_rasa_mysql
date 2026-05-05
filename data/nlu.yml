@@ -1,0 +1,34 @@
+version: "3.1"
+
+nlu:
+- intent: cumprimentar
+  examples: |
+    - oi
+    - olá
+    - bom dia
+    - boa tarde
+
+- intent: consultar_medicamento
+  examples: |
+    - tem o remédio [Paracetamol](medicamento)?
+    - você possui [Dipirona](medicamento) em estoque?
+    - buscar medicamento [Amoxicilina](medicamento)
+    - quero saber sobre o [Ibuprofeno](medicamento)
+
+- intent: listar_fabricantes
+  examples: |
+    - quais fabricantes vocês trabalham?
+    - liste os laboratórios
+    - quais são os fornecedores?
+
+- intent: verificar_validade
+  examples: |
+    - o [Paracetamol](medicamento) está vencido?
+    - qual a validade do [Omeprazol](medicamento)?
+    - verifique se o [Aspirina](medicamento) ainda vale
+
+- intent: consultar_compras
+  examples: |
+    - quero ver minhas compras do CPF [12345678901](cpf)
+    - o que eu comprei com meu documento [23456789012](cpf)?
+    - histórico de compras do CPF [34567890123](cpf)

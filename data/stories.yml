@@ -1,0 +1,14 @@
+version: "3.1"
+
+stories:
+- story: consulta simples de remedio
+  steps:
+  - intent: cumprimentar
+  - action: utter_cumprimentar
+  - intent: consultar_medicamento
+  - action: action_consultar_medicamento
+
+- story: verificar validade de produto
+  steps:
+  - intent: verificar_validade
+  - action: action_verificar_validade

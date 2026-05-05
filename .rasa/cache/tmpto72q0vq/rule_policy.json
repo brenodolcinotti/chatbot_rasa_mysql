@@ -1,0 +1,34 @@
+{
+  "lookup": {
+    "rules": {
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}]": "action_listar_fabricantes",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}, {\"prev_action\": {\"action_name\": \"action_listar_fabricantes\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_compras\"}}]": "action_consultar_compras",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_compras\"}}, {\"prev_action\": {\"action_name\": \"action_consultar_compras\"}, \"user\": {\"intent\": \"consultar_compras\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}]": "action_consultar_medicamento",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}, {\"prev_action\": {\"action_name\": \"action_consultar_medicamento\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"cumprimentar\"}}]": "utter_cumprimentar",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"cumprimentar\"}}, {\"prev_action\": {\"action_name\": \"utter_cumprimentar\"}, \"user\": {\"intent\": \"cumprimentar\"}}]": "action_listen",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"verificar_validade\"}}]": "action_verificar_validade",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"verificar_validade\"}}, {\"prev_action\": {\"action_name\": \"action_verificar_validade\"}, \"user\": {\"intent\": \"verificar_validade\"}}]": "action_listen"
+    },
+    "rule_only_slots": [],
+    "rule_only_loops": [],
+    "rules_for_loop_unhappy_path": {},
+    "rules_not_in_stories": [
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"verificar_validade\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_compras\"}}, {\"prev_action\": {\"action_name\": \"action_consultar_compras\"}, \"user\": {\"intent\": \"consultar_compras\"}}]",
+      "predicting default action with intent back",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_compras\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"verificar_validade\"}}, {\"prev_action\": {\"action_name\": \"action_verificar_validade\"}, \"user\": {\"intent\": \"verificar_validade\"}}]",
+      "predicting default action with intent session_start",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}, {\"prev_action\": {\"action_name\": \"action_listar_fabricantes\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}, {\"prev_action\": {\"action_name\": \"action_consultar_medicamento\"}, \"user\": {\"intent\": \"consultar_medicamento\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"listar_fabricantes\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"cumprimentar\"}}, {\"prev_action\": {\"action_name\": \"utter_cumprimentar\"}, \"user\": {\"intent\": \"cumprimentar\"}}]",
+      "[{\"prev_action\": {\"action_name\": \"action_listen\"}, \"user\": {\"intent\": \"cumprimentar\"}}]",
+      "predicting default action with intent restart"
+    ]
+  }
+}
